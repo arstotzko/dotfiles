@@ -1,0 +1,15 @@
+{
+  "version": "1",
+  "target": {
+    "vm": {
+      "files": {
+        "include": [
+          ".config",
+          "bin",
+          ".zshenv",
+          ".zshrc"
+        ]
+      }
+    }
+  }
+}
