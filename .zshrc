@@ -65,6 +65,12 @@ bindkey "\e[3~" delete-char
 bindkey '\e[1~' beginning-of-line
 bindkey '\e[4~' end-of-line
 
+## search
+bindkey '^[[A' history-beginning-search-backward
+bindkey '^[[B' history-beginning-search-forward
+bindkey '^[OA' history-beginning-search-backward
+bindkey '^[OB' history-beginning-search-forward
+
 ## vanilla behavior is to move by characters
 bindkey -M viins '^b' backward-word
 bindkey -M viins '^f' forward-word
